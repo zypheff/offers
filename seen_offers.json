@@ -1036,5 +1036,29 @@
     "nombre": "SOPORTE DE ESCRITORIO PARA SISTEMAS POS SPEAKA PROFESSIONAL SP-POS-200",
     "enlace": "shop-product-detail.php?prod=5287",
     "precio": "$25.58 S/. 90.04"
+  },
+  {
+    "id": "shop-product-detail.php?prod=5305|MONITOR 24 IPS ASUS VY249HGR OPEN BOX 1080P 120HZ 1MS HDMI VGA",
+    "nombre": "MONITOR 24 IPS ASUS VY249HGR OPEN BOX 1080P 120HZ 1MS HDMI VGA",
+    "enlace": "shop-product-detail.php?prod=5305",
+    "precio": "$55.00 S/. 193.60"
+  },
+  {
+    "id": "shop-product-detail.php?prod=5301|POWERBANK TEROS TE-7060GY 10000MAH 22.5W INALAMBRICO 15W USB-C LIGHTNING",
+    "nombre": "POWERBANK TEROS TE-7060GY 10000MAH 22.5W INALAMBRICO 15W USB-C LIGHTNING",
+    "enlace": "shop-product-detail.php?prod=5301",
+    "precio": "$10.00 S/. 35.20"
+  },
+  {
+    "id": "shop-product-detail.php?prod=5300|AUDIFONO INALAMBRICOS TEROS TE-8038N USB-C BLACK BLUETOOTH 5.4",
+    "nombre": "AUDIFONO INALAMBRICOS TEROS TE-8038N USB-C BLACK BLUETOOTH 5.4",
+    "enlace": "shop-product-detail.php?prod=5300",
+    "precio": "$5.00 S/. 17.60"
+  },
+  {
+    "id": "shop-product-detail.php?prod=5299|MOCHILA TEROS TE-9053OB OCRE AZUL NYLON + PU",
+    "nombre": "MOCHILA TEROS TE-9053OB OCRE AZUL NYLON + PU",
+    "enlace": "shop-product-detail.php?prod=5299",
+    "precio": "$7.00 S/. 24.64"
   }
 ]
